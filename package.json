@@ -1,0 +1,10 @@
+{
+  "name": "prashna",
+  "version": "1.0.0",
+  "description": "Ask a table questions with SQL",
+  "author": "Anuz Yadav (https://www.instagram.com/anuzz_yadu)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test.js"
+  }
+}
